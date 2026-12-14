@@ -23,8 +23,10 @@ SolidWorks 2024 / 2025 理论兼容（接口一致），**但未实测**，不�
 真机验证
 - 标准件：7/7 全绿，100 分
 - 尺寸做错：69 分
-- 少做一步：82 分
+- 少做一步：83 分
 - 漏圆角：91 分，补上后 100 分
+
+> 分数以 验证记录/result.json 为准；材料与记录不一致时，以记录为准并修正材料。
 
 ## 许可 / License
 
@@ -64,7 +66,7 @@ This is a standalone local app. It does not install into SolidWorks, registers n
 Verified on real SolidWorks
 - Standard part: 7/7 steps green, 100/100
 - Wrong dimension: 69
-- One step missing: 82
+- One step missing: 83
 - Missing fillet: 91, then 100 after fixing
 
 ## License
