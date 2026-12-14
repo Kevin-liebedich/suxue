@@ -9,7 +9,7 @@
 
 - 免安装，**无需 Python 或任何依赖库**，解压双击 `启动建模教练.exe` 即可运行
 - 程序自动定位 SolidWorks 类型库，**SolidWorks 安装于任意盘符 / 自定义目录均可正常使用**
-- 本包同时包含 `源码\`（公开供学习，禁止商用；见下方许可）
+- 本包同时包含 `源码\`（公开供学习；机构部署、付费教学与商业用途须取得书面授权；见下方许可）
 - 更早的 v1.0（需 Python 环境，约 1 MB）保留在 Releases 中，仅作历史版本
 
 **运行环境（已验证）**：Windows 10 / 11（64 位）+ **SolidWorks 2026 SP04.1**。
@@ -28,18 +28,16 @@ SolidWorks 2024 / 2025 理论兼容（接口一致），**但未实测**，不�
 
 ## 许可 / License
 
-本项目**源代码公开，仅供学习、研究与个人非商业使用**。
-**禁止任何商业用途**（包括但不限于：企业内训或生产使用、二次销售、对外提供付费服务、竞赛以外的经营活动）。
-任何商业使用须事先联系作者并取得书面授权。
+本项目**源代码公开，个人学习与单课堂教学免费；机构部署、付费教学与商业用途须取得书面授权**。
+详见 `LICENSE`（**塑学教育许可 1.0**）、`机构授权说明.md` 与 `商用授权说明.md`。
 
-This project's **source code is publicly available for learning, research and personal
-non-commercial use only**. **Commercial use of any kind is prohibited** (including corporate
-training or production use, resale, paid services, and any business operation outside the
-competition). Commercial use requires prior written authorization from the author.
+The source code is public. **Personal learning and single-classroom teaching are free; institutional deployment, paid teaching, and commercial use require written authorization.** See `LICENSE` (**Shuxue Education License 1.0**), `机构授权说明.md` and `商用授权说明.md`.
 
-详见 `LICENSE`（**PolyForm Noncommercial 1.0.0**）与 `商用授权说明.md` / See `LICENSE` (**PolyForm Noncommercial 1.0.0**) and `商用授权说明.md`.
+本仓库适用许可名称：**塑学教育许可 1.0 / Shuxue Education License 1.0**；全文见 `LICENSE`。
 
-本仓库适用许可名称：**PolyForm Noncommercial 1.0.0**；全文见 `LICENSE`。
+## 许可变更
+- v1.1.0 及之前：PolyForm Noncommercial 1.0.0
+- 自本次文档更新起：塑学教育许可 1.0（见 LICENSE）；旧版本已发布的授权不受影响
 
 ---
 
@@ -53,7 +51,7 @@ Download: see Releases on the right (recommended **v1.1.0** · portable exe, Win
 
 - Portable, **no Python or other libraries required**; unzip and double-click `启动建模教练.exe`
 - Automatically locates the SolidWorks type library, **SolidWorks installed on any drive / in a custom directory works**
-- This package also includes `源码\` (public source for learning, non-commercial use only; see License below)
+- This package also includes `源码\` (public source for learning; institutional deployment, paid teaching and commercial use require written authorization; see License below)
 - The older v1.0 (requires a Python environment, about 1 MB) remains in Releases for historical reference
 
 **Tested environment**: Windows 10/11 (64-bit) + **SolidWorks 2026 SP04.1**.
@@ -71,4 +69,8 @@ Verified on real SolidWorks
 
 ## License
 
-The full bilingual terms are in the “许可 / License” section above. Source code is publicly available for learning, research and personal non-commercial use only; commercial use requires prior written authorization from the author. See `LICENSE` (PolyForm Noncommercial 1.0.0) and `商用授权说明.md`.
+See the bilingual “许可 / License” section above (Shuxue Education License 1.0). Source code is public; personal learning and single-classroom teaching are free; institutional deployment, paid teaching and commercial use require written authorization. See `LICENSE` and `机构授权说明.md`.
+
+## License change
+- Up to v1.1.0: PolyForm Noncommercial 1.0.0
+- From this documentation update: Shuxue Education License 1.0 (see LICENSE); licenses already granted for older releases are unaffected.
