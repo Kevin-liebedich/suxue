@@ -5,7 +5,12 @@
 
 产品介绍页：https://kevin-liebedich.github.io/suxue/
 
-下载：见右侧 Releases（Windows + SolidWorks 2024 以上，177 KB）
+下载：见右侧 Releases（推荐 **v1.1.0** · 免安装 exe，Windows + SolidWorks 2024 以上，约 27 MB）
+
+- 免安装，**无需 Python 或任何依赖库**，解压双击 `启动建模教练.exe` 即可运行
+- 程序自动定位 SolidWorks 类型库，**SolidWorks 安装于任意盘符 / 自定义目录均可正常使用**
+- 本包同时包含 `源码\`（公开供学习，禁止商用；见下方许可）
+- 更早的 v1.0（需 Python 环境，约 1 MB）保留在 Releases 中，仅作历史版本
 
 说明
 判分不使用大模型：同一份作业每次结果必须一样，学校要能申诉；AI 只负责出题与讲评。
@@ -17,8 +22,20 @@
 - 少做一步：82 分
 - 漏圆角：91 分，补上后 100 分
 
-许可
-本项目代码暂未开源，试用请通过产品页联系。
+## 许可 / License
+
+本项目**源代码公开，仅供学习、研究与个人非商业使用**。
+**禁止任何商业用途**（包括但不限于：企业内训或生产使用、二次销售、对外提供付费服务、竞赛以外的经营活动）。
+任何商业使用须事先联系作者并取得书面授权。
+
+This project's **source code is publicly available for learning, research and personal
+non-commercial use only**. **Commercial use of any kind is prohibited** (including corporate
+training or production use, resale, paid services, and any business operation outside the
+competition). Commercial use requires prior written authorization from the author.
+
+详见 `LICENSE` 与 `商用授权说明.md` / See `LICENSE` and `商用授权说明.md`.
+
+本仓库适用许可名称：**塑学 · AI 建模教学引擎（自定义非商业许可）**；全文见 `LICENSE`。
 
 ---
 
@@ -28,7 +45,12 @@ Real-time step-by-step grading while students model in SolidWorks. It reads the 
 
 Product page: https://kevin-liebedich.github.io/suxue/
 
-Download: see Releases on the right (Windows, SolidWorks 2024+, 177 KB)
+Download: see Releases on the right (recommended **v1.1.0** · portable exe, Windows + SolidWorks 2024+, about 27 MB)
+
+- Portable, **no Python or other libraries required**; unzip and double-click `启动建模教练.exe`
+- Automatically locates the SolidWorks type library, **SolidWorks installed on any drive / in a custom directory works**
+- This package also includes `源码\` (public source for learning, non-commercial use only; see License below)
+- The older v1.0 (requires a Python environment, about 1 MB) remains in Releases for historical reference
 
 Notes
 Grading does not use an LLM. The same submission must always receive the same score, so a school can appeal it. The LLM is used only to write hints and summaries.
@@ -40,5 +62,6 @@ Verified on real SolidWorks
 - One step missing: 82
 - Missing fillet: 91, then 100 after fixing
 
-License
-Source is not open at this time. For a trial, please use the contact on the product page.
+## License
+
+The full bilingual terms are in the “许可 / License” section above. Source code is publicly available for learning, research and personal non-commercial use only; commercial use requires prior written authorization from the author. See `LICENSE` and `商用授权说明.md`.
