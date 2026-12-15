@@ -8,6 +8,7 @@
 界面演示（静态）：https://kevin-liebedich.github.io/suxue/demo/
 
 下载：见右侧 Releases（推荐 **v1.1.0** · 免安装 exe，Windows + SolidWorks 2026（已验证），约 27 MB）
+安装与运行说明：[安装说明.md](安装说明.md)
 
 - 免安装，**无需 Python 或任何依赖库**，解压双击 `启动建模教练.exe` 即可运行
 - 程序自动定位 SolidWorks 类型库，**SolidWorks 安装于任意盘符 / 自定义目录均可正常使用**
@@ -52,6 +53,7 @@ Real-time step-by-step grading while students model in SolidWorks. It reads the 
 Product page: https://kevin-liebedich.github.io/suxue/
 
 Download: see Releases on the right (recommended **v1.1.0** · portable exe, Windows + SolidWorks 2026 (tested), about 27 MB)
+Installation guide: [安装说明.md](安装说明.md)
 
 - Portable, **no Python or other libraries required**; unzip and double-click `启动建模教练.exe`
 - Automatically locates the SolidWorks type library, **SolidWorks installed on any drive / in a custom directory works**
@@ -85,3 +87,6 @@ See the bilingual “许可 / License” section above (Shuxue Education License
 ## License change
 - Up to v1.1.0: PolyForm Noncommercial 1.0.0
 - From this documentation update: Shuxue Education License 1.0 (see LICENSE); licenses already granted for older releases are unaffected.
+
+联系邮箱：2890913565@qq.com
+Contact: 2890913565@qq.com
