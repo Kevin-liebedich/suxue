@@ -71,6 +71,13 @@ Verified on real SolidWorks
 - One step missing: 83
 - Missing fillet: 91, then 100 after fixing
 
+## 常见问题 / FAQ
+
+- **若出现「Windows 已保护你的电脑」**：点「更多信息」→「仍要运行」。
+- **若被杀毒软件拦截**：选择允许运行或加入白名单。
+- **If "Windows protected your PC" appears**: click **More info → Run anyway**.
+- **If your antivirus blocks the program**: choose **Allow** or add it to the whitelist.
+
 ## License
 
 See the bilingual “许可 / License” section above (Shuxue Education License 1.0). Source code is public; personal learning and single-classroom teaching are free; institutional deployment, paid teaching and commercial use require written authorization. See `LICENSE` and `机构授权说明.md`.
