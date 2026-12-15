@@ -5,6 +5,8 @@
 
 产品介绍页：https://kevin-liebedich.github.io/suxue/
 
+界面演示（静态）：https://kevin-liebedich.github.io/suxue/demo/
+
 下载：见右侧 Releases（推荐 **v1.1.0** · 免安装 exe，Windows + SolidWorks 2026（已验证），约 27 MB）
 
 - 免安装，**无需 Python 或任何依赖库**，解压双击 `启动建模教练.exe` 即可运行
